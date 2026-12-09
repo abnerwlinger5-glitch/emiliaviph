@@ -2,17 +2,17 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://t.me/letyciasoaresh_bot?start=start",
+      "destination": "https://telegram.me/emiliaviip_bot?start=start",
       "permanent": false
     },
     {
       "source": "/vip",
-      "destination": "https://t.me/letyciasoaresh_bot?start=start",
+      "destination": "https://telegram.me/emiliaviip_bot?start=start",
       "permanent": false
     },
     {
       "source": "/:codigo((?!_next|api|favicon|robots|sitemap)[A-Za-z0-9_-]{1,64})",
-      "destination": "https://t.me/letyciasoaresh_bot?start=:codigo",
+      "destination": "https://telegram.me/emiliaviip_bot?start=:codigo",
       "permanent": false
     }
   ]
